@@ -60,8 +60,8 @@
         width * 0.7, height * 0.15, 0,
         width * 0.7, height * 0.15, width * 0.5
       );
-      gradient.addColorStop(0, 'rgba(91, 95, 255, 0.03)');
-      gradient.addColorStop(0.5, 'rgba(0, 240, 255, 0.01)');
+      gradient.addColorStop(0, 'rgba(255, 215, 0, 0.03)');
+      gradient.addColorStop(0.5, 'rgba(255, 170, 0, 0.01)');
       gradient.addColorStop(1, 'transparent');
       ctx.fillStyle = gradient;
       ctx.fillRect(0, 0, width, height);
@@ -71,7 +71,7 @@
         const twinkle = Math.sin(time * star.speed * 2 + star.phase) * 0.3 + 0.7;
         ctx.beginPath();
         ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(200, 220, 255, ${star.alpha * twinkle})`;
+        ctx.fillStyle = `rgba(255, 230, 150, ${star.alpha * twinkle})`;
         ctx.fill();
       }
 
@@ -82,8 +82,8 @@
         const tailY = s.y - Math.sin(s.angle) * s.length;
 
         const grad = ctx.createLinearGradient(s.x, s.y, tailX, tailY);
-        grad.addColorStop(0, `rgba(0, 240, 255, ${s.alpha})`);
-        grad.addColorStop(1, 'rgba(0, 240, 255, 0)');
+        grad.addColorStop(0, `rgba(255, 215, 0, ${s.alpha})`);
+        grad.addColorStop(1, 'rgba(255, 215, 0, 0)');
 
         ctx.beginPath();
         ctx.moveTo(s.x, s.y);
